@@ -1,9 +1,20 @@
-Main index
---
+Basics
+------   
+1. [Installation](INSTALL.md) 
+2. [Dictionary](phasePropertiesDict.md) 
+3. [Solvers](solvers.md) 
+4. [Tutorials](tutorials.md)
 
-|  Basics                     | Closures                            |    Auxiliary Equations               | dynamic Parameters  |
-|:---                         |:---                                 |:---                                  |:---                 |
-| [Installation](INSTALL.md)  | [Stress Closures](ClsStress.md)     | [Defining a new equation](EqnNew.md) | [Usage](DynMain.md) |
-| [Dictionary](phasePropertiesDict.md)       | [Interphase Closures](ClsInter.md)  |            
-|[Solvers](solvers.md)    | [Equation Closures](ClsEqn.md)      |                 
-|  [Tutorials](tutorials.md)   | [Equation Closures](ClsEqn.md)      |     |
+Closures
+--------
+1. [Stress Closures](ClsStress.md) 
+2. [Interphase Closures](ClsInter.md)
+3. [Equation Closures](ClsEqn.md)  
+
+Auxiliary Equations
+------------------- 
+1. [Defining a new equation](EqnNew.md)
+
+Dynamic Parameters
+------------------
+1. [Usage](DynMain.md)
