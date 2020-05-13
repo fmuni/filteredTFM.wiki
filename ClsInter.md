@@ -59,11 +59,11 @@ Available interphase closures
 
 | drag microscopic | drag heterogeneous correction | Nusselt microscopic | Nusselt heterogeneous correction |
 |:-- |:-- |:-- |:-- |
-| [Ergun](Ergun)  | [homogeneous](hhomo)  | [RanzMarshall](RM)| [homogeneous](hhomo) |
-| [Gibilaro](Gibilaro)  | [Cloete](hCloete)  | [Spherical](Spherical) |
-| [GidaspowErgunWenYu](GidaspowErgunWenYu)  | [Igci](hIgci) ||
-| [GidaspowSchillerNaumann](GidaspowSchillerNaumann)  | [Milioli](hMilioli) ||
-| [IshiiZuber](IshiiZuber)  | [SchneiderbauerPirker](hSP)  ||
+| [Ergun](Ergun)  | [homogeneous](homo)  | [RanzMarshall](RM)| [homogeneous](homo) |
+| [Gibilaro](Gibilaro)  | [Cloete](Cloete)  | [Spherical](Spherical) |
+| [GidaspowErgunWenYu](GidaspowErgunWenYu)  | [Igci](Igci) ||
+| [GidaspowSchillerNaumann](GidaspowSchillerNaumann)  | [Milioli](Milioli) ||
+| [IshiiZuber](IshiiZuber)  | [SchneiderbauerPirker](SP)  ||
 | [Lain](Lain)  |  ||
 | [SchillerNaumann](SchillerNaumann)  |||
 | [SyamlalOBrien](SyamlalOBrien)  |||
