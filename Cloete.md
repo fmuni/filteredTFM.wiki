@@ -19,4 +19,4 @@ Examples
        }
 ```
 
-Back to [interphase closures](../../ClsInter.md).
+Back to [interphase closures](ClsInter.md).

@@ -1,8 +1,8 @@
-WenYu micro-drag closure
+SchillerNaumann micro-drag closure
 ==
 Description
 --
-WenYu correlation for closing the micro-drag.
+SchillerNaumann correlation for closing the micro-drag.
 
 Syntax
 --
@@ -15,9 +15,9 @@ Examples
 ```
    microscopicDragLaw
    {
-    type           WenYu;
+    type           SchillerNaumann;
     residualRe     1e-3;
    }
 ```
 
-Back to [interphase closures](../../ClsInter.md).
+Back to [interphase closures](ClsInter.md).

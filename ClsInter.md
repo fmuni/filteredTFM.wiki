@@ -59,14 +59,14 @@ Available interphase closures
 
 | drag microscopic | drag heterogeneous correction | Nusselt microscopic | Nusselt heterogeneous correction |
 |:-- |:-- |:-- |:-- |
-| [Ergun](ClsInter/drag/Ergun.md)  | [homogeneous](ClsInter/hdrag/homo.md)  | [RanzMarshall](ClsInter/heat/RM.md)| [homogeneous](ClsInter/hdrag/homo.md) |
-| [Gibilaro](ClsInter/drag/Gibilaro.md)  | [Cloete](ClsInter/hdrag/Cloete.md)  | [Spherical](ClsInter/heat/Spherical.md) |
-| [GidaspowErgunWenYu](ClsInter/drag/GidaspowErgunWenYu.md)  | [Igci](ClsInter/hdrag/Igci.md) ||
-| [GidaspowSchillerNaumann](ClsInter/drag/GidaspowSchillerNaumann.md)  | [Milioli](ClsInter/hdrag/Milioli.md) ||
-| [IshiiZuber](ClsInter/drag/IshiiZuber.md)  | [SchneiderbauerPirker](ClsInter/hdrag/SP.md)  ||
-| [Lain](ClsInter/drag/Lain.md)  |  ||
-| [SchillerNaumann](ClsInter/drag/SchillerNaumann.md)  |||
-| [SyamlalOBrien](ClsInter/drag/SyamlalOBrien.md)  |||
-| [WenYu](ClsInter/drag/WenYu)  |||
+| [Ergun](Ergun.md)  | [homogeneous](hhomo.md)  | [RanzMarshall](RM.md)| [homogeneous](hhomo.md) |
+| [Gibilaro](Gibilaro.md)  | [Cloete](hCloete.md)  | [Spherical](Spherical.md) |
+| [GidaspowErgunWenYu](GidaspowErgunWenYu.md)  | [Igci](hIgci.md) ||
+| [GidaspowSchillerNaumann](GidaspowSchillerNaumann.md)  | [Milioli](hMilioli.md) ||
+| [IshiiZuber](IshiiZuber.md)  | [SchneiderbauerPirker](hSP.md)  ||
+| [Lain](Lain.md)  |  ||
+| [SchillerNaumann](SchillerNaumann.md)  |||
+| [SyamlalOBrien](SyamlalOBrien.md)  |||
+| [WenYu](WenYu)  |||
 
-Back to [main index](01_main.md).
+Back to [Home](Home.md).

@@ -62,7 +62,7 @@ Available stress sub-closures
 
 | micro-scale               | frictional | meso-scale |
 |:---                       |:---        |:---        |
-| [molecular](ClsStress/micro/ms.md)  | [CloeteFrictional](ClsStress/frictional/Cloete.md) | [SarkarMeso](ClsStress/meso/Sarkar.md) |
-| [SarkarMicro](ClsStress/micro/Sarkar.md)  | [SchneiderbauerFrictional](ClsStress/frictional/Schneiderbauer.md) |
+| [molecular](ms.md)  | [CloeteFrictional](Cloete.md) | [SarkarMeso](Sarkar.md) |
+| [SarkarMicro](Sarkar.md)  | [SchneiderbauerFrictional](Schneiderbauer.md) |
 
-Back to [main index](01_main.md).
+Back to [Home](Home.md).

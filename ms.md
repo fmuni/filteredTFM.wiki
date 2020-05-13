@@ -13,7 +13,7 @@ No additional entries are required.
 
 Examples
 --
-In [stressClosure](../../ClsStress.md):
+In [stressClosure](ClsStress.md):
 
 ```
       microScale
@@ -22,4 +22,4 @@ In [stressClosure](../../ClsStress.md):
       }
 ```
 
-Back to [stress closures](../../ClsStress.md).
+Back to [stress closures](ClsStress.md).

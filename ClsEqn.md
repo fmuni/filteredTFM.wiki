@@ -34,5 +34,5 @@ Available sub-closures
 
 | scalar field | vector field | tensor field |
 |:-- |:-- |:-- |
-| [kinetic energy equilibrium](ClsEqn/kEquilibrium.md)
-| [phase volume fraction variance equilibrium](ClsEqn/alphaVarEquilibrium.md)
+| [kinetic energy equilibrium](kEquilibrium.md)
+| [phase volume fraction variance equilibrium](alphaVarEquilibrium.md)

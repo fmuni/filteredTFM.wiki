@@ -44,7 +44,7 @@ due to the relative motion between the gas and particle phases, and one diffusiv
 
 Additionally, the library features the __eulerianFilteredTFM solver__ and verification cases.
 
-Main index
+Home
 --
 
 |  Basics                     | Closures                            |    Auxiliary Equations               | dynamic Parameters  |
