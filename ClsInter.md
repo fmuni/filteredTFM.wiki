@@ -10,7 +10,7 @@ Specifically momentum and heat transfer (drag and heat transfer coefficient).
 Syntax
 --
 
-They are specified in [phasePropertiesDict](phasePropertiesDict.md) as:
+They are specified in [phasePropertiesDict](phasePropertiesDict) as:
 
 * __drag__: sub-dictionay for the drag coefficient.
  * __microscopicDragLaw__: sub-dictionary for the microscopic closure.
@@ -59,14 +59,14 @@ Available interphase closures
 
 | drag microscopic | drag heterogeneous correction | Nusselt microscopic | Nusselt heterogeneous correction |
 |:-- |:-- |:-- |:-- |
-| [Ergun](Ergun.md)  | [homogeneous](hhomo.md)  | [RanzMarshall](RM.md)| [homogeneous](hhomo.md) |
-| [Gibilaro](Gibilaro.md)  | [Cloete](hCloete.md)  | [Spherical](Spherical.md) |
-| [GidaspowErgunWenYu](GidaspowErgunWenYu.md)  | [Igci](hIgci.md) ||
-| [GidaspowSchillerNaumann](GidaspowSchillerNaumann.md)  | [Milioli](hMilioli.md) ||
-| [IshiiZuber](IshiiZuber.md)  | [SchneiderbauerPirker](hSP.md)  ||
-| [Lain](Lain.md)  |  ||
-| [SchillerNaumann](SchillerNaumann.md)  |||
-| [SyamlalOBrien](SyamlalOBrien.md)  |||
+| [Ergun](Ergun)  | [homogeneous](hhomo)  | [RanzMarshall](RM)| [homogeneous](hhomo) |
+| [Gibilaro](Gibilaro)  | [Cloete](hCloete)  | [Spherical](Spherical) |
+| [GidaspowErgunWenYu](GidaspowErgunWenYu)  | [Igci](hIgci) ||
+| [GidaspowSchillerNaumann](GidaspowSchillerNaumann)  | [Milioli](hMilioli) ||
+| [IshiiZuber](IshiiZuber)  | [SchneiderbauerPirker](hSP)  ||
+| [Lain](Lain)  |  ||
+| [SchillerNaumann](SchillerNaumann)  |||
+| [SyamlalOBrien](SyamlalOBrien)  |||
 | [WenYu](WenYu)  |||
 
-Back to [Home](Home.md).
+Back to [Home](Home).

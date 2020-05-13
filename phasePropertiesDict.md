@@ -36,7 +36,7 @@ For each phase, an additional sub-dictionary is required where the following ent
 * __alphaMax__: maximum allowable phase fraction (also used in some correlations).
 * __residualAlpha__: tolerance value for the phase volume fraction.
 
-Other entries are described in the [stress closure section](ClsStress.md).
+Other entries are described in the [stress closure section](ClsStress).
 
 ```
 particles
@@ -78,7 +78,7 @@ particles
 
 }
 
-Remaining entries are described in the documentation for [interphase closures](ClsInter.md), [auxiliary equations](EqnNew.md) and [dynamic parameters](DynMain.md).
+Remaining entries are described in the documentation for [interphase closures](ClsInter), [auxiliary equations](EqnNew) and [dynamic parameters](DynMain).
 
 ```
 
@@ -229,4 +229,4 @@ dynamicParameters
 
 ```
 
-Back to [Home](Home.md).
+Back to [Home](Home).

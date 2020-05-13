@@ -15,7 +15,7 @@ Allows definition of auxiliary equations to be used in further calculations.
 Syntax
 --
 
-In [phaseProperties](phasePropertiesDict.md), additional equations are defined
+In [phaseProperties](phasePropertiesDict), additional equations are defined
 using the _equations_ sub-dictionary.
 
 Here, additional fields are created from:
@@ -46,7 +46,7 @@ __NOTE__: transport equations require an additional entry:
  * __dispersed__: the carrier phase is the dispersed phase.
  * __mixture__: the field is transported by the mixture velocity field.
 
-Each auxiliary equation requires the user to specify a [closure](ClsEqn.md).
+Each auxiliary equation requires the user to specify a [closure](ClsEqn).
 
 Examples
 --
@@ -87,4 +87,4 @@ equations
 
 ```
 
-Back to [Home](Home.md).
+Back to [Home](Home).

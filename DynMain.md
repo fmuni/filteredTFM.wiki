@@ -9,7 +9,7 @@ Syntax
 --
 
 Dynamic parameters are defined in the _dynamicParameters_ sub-dictionary in the
-[_phaseProperties_ dictionary](phasePropertiesDict.md).
+[_phaseProperties_ dictionary](phasePropertiesDict).
 
 * __constantFilterSize__ (optional): use this keyword when the mesh is uniform. When the keyword is present faster algorithms are used when filter size is required.
 
@@ -34,4 +34,4 @@ dynamicParameters
 }
 
 ```
-Back to [Home](Home.md).
+Back to [Home](Home).

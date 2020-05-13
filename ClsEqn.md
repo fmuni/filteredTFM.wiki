@@ -4,12 +4,12 @@ Equation Closures
 Description
 --
 
-Closures for user-defined equations introduced via the [auxiliary equations](EqnNew.md) utility. They are specified for each auxiliary equation.
+Closures for user-defined equations introduced via the [auxiliary equations](EqnNew) utility. They are specified for each auxiliary equation.
 
 Syntax
 --
 
-In _eulerianFilteredTFM_, each equation has one closure that is composed of several sub-closures. Such sub-closures are declared in the [equation sub-dictionary](EqnNew.md) using:
+In _eulerianFilteredTFM_, each equation has one closure that is composed of several sub-closures. Such sub-closures are declared in the [equation sub-dictionary](EqnNew) using:
 
 *  __subClosures__: requires a list of strings. List of sub closures used to close the auxiliary equation.
 
@@ -17,7 +17,7 @@ In addition, sub-closures are defined in dedicated sub-dictionaries.
 
 Examples
 --
-In the [equation sub-dictionary](EqnNew.md):
+In the [equation sub-dictionary](EqnNew):
 ```
  subClosures  kEquilibrium;
 
@@ -34,5 +34,5 @@ Available sub-closures
 
 | scalar field | vector field | tensor field |
 |:-- |:-- |:-- |
-| [kinetic energy equilibrium](kEquilibrium.md)
-| [phase volume fraction variance equilibrium](alphaVarEquilibrium.md)
+| [kinetic energy equilibrium](kEquilibrium)
+| [phase volume fraction variance equilibrium](alphaVarEquilibrium)

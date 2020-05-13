@@ -19,7 +19,7 @@ appendix of Schneiderbauer et al. 2013 (DOI:10.1002/aic.14155).
 
 Examples
 --
-In [stressClosure](ClsStress.md):
+In [stressClosure](ClsStress):
 
 ```
       frictional
@@ -33,4 +33,4 @@ In [stressClosure](ClsStress.md):
 ```
 Notice that we used the same values as Schneiderbauer et al. (2013) for the model parameters.
 
-Back to [stress closures](ClsStress.md).
+Back to [stress closures](ClsStress).

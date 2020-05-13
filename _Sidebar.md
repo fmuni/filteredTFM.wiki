@@ -1,20 +1,20 @@
 Basics
 ------   
-1. [Installation](INSTALL.md) 
-2. [Dictionary](phasePropertiesDict.md) 
-3. [Solvers](solvers.md) 
-4. [Tutorials](tutorials.md)
+1. [Installation](INSTALL) 
+2. [Dictionary](phasePropertiesDict) 
+3. [Solvers](solvers) 
+4. [Tutorials](tutorials)
 
 Closures
 --------
-1. [Stress Closures](ClsStress.md) 
-2. [Interphase Closures](ClsInter.md)
-3. [Equation Closures](ClsEqn.md)  
+1. [Stress Closures](ClsStress) 
+2. [Interphase Closures](ClsInter)
+3. [Equation Closures](ClsEqn)  
 
 Auxiliary Equations
 ------------------- 
-1. [Defining a new equation](EqnNew.md)
+1. [Defining a new equation](EqnNew)
 
 Dynamic Parameters
 ------------------
-1. [Usage](DynMain.md)
+1. [Usage](DynMain)

@@ -4,12 +4,12 @@ Stress Closures
 Description
 --
 
-Stress closures in __eulerianFilteredTFM__ are specified in [phasePropertiesDict](phasePropertiesDict.md)
+Stress closures in __eulerianFilteredTFM__ are specified in [phasePropertiesDict](phasePropertiesDict)
 for each phase. The dispersed phase requires three closures (meso-scale, frictional and micro-scale) while the continuous phase requires two closures (meso-scale, micro-scale).
 
 Syntax
 --
-Each phase in [phasePropertiesDict](phasePropertiesDict.md) requires a sub-dictionary named _stressClosure_ which contains sub-dictionaries for each _sub-closure_. We refer to the functional form of a specific closure (i.e., meso-scale, frictional or microScale) as _sub-Closure_.
+Each phase in [phasePropertiesDict](phasePropertiesDict) requires a sub-dictionary named _stressClosure_ which contains sub-dictionaries for each _sub-closure_. We refer to the functional form of a specific closure (i.e., meso-scale, frictional or microScale) as _sub-Closure_.
 
 Each sub-closure will require the follwing entry:
 * __type__: requires a string. Name of the model to use (entring __none__ will disable the sub-closure).
@@ -62,7 +62,7 @@ Available stress sub-closures
 
 | micro-scale               | frictional | meso-scale |
 |:---                       |:---        |:---        |
-| [molecular](ms.md)  | [CloeteFrictional](Cloete.md) | [SarkarMeso](Sarkar.md) |
-| [SarkarMicro](Sarkar.md)  | [SchneiderbauerFrictional](Schneiderbauer.md) |
+| [molecular](ms)  | [CloeteFrictional](Cloete) | [SarkarMeso](Sarkar) |
+| [SarkarMicro](Sarkar)  | [SchneiderbauerFrictional](Schneiderbauer) |
 
-Back to [Home](Home.md).
+Back to [Home](Home).

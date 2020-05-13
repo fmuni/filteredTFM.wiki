@@ -19,7 +19,7 @@ __NOTE__: the user has to provide an equation for the __otherPhaseK__ field! (se
 Examples
 --
 
-In the [auxiliary equations sub-dictionary](EqnNew.md):
+In the [auxiliary equations sub-dictionary](EqnNew):
 ```
 
 fieldsToSolve (k.particles, k.air);
@@ -55,4 +55,4 @@ k.air
 
 ```
 
-Back to [equation closures](ClsEqn.md).
+Back to [equation closures](ClsEqn).
