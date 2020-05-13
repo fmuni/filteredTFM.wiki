@@ -78,9 +78,9 @@ particles
 
 }
 
+```
 Remaining entries are described in the documentation for [interphase closures](ClsInter.md), [auxiliary equations](EqnNew.md) and [dynamic parameters](DynMain.md).
 
-```
 
 Examples
 --
